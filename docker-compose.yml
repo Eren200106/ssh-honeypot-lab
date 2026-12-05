@@ -1,0 +1,19 @@
+# Лабораториялық желі: `internal: true` -> контейнерлер интернетке шықпайды, порт хостқа ашылмайды.
+services:
+  cowrie:
+    image: cowrie/cowrie:latest
+    container_name: cowrie
+    restart: unless-stopped
+    environment:
+      - COWRIE_TELNET_ENABLED=no
+    networks: [lab]
+
+  attacker:
+    build: ./attacker
+    container_name: attacker
+    depends_on: [cowrie]
+    networks: [lab]
+
+networks:
+  lab:
+    internal: true
