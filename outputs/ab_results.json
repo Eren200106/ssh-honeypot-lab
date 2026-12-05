@@ -1,0 +1,30 @@
+{
+  "n_A": 285,
+  "n_B": 268,
+  "alpha": 0.05,
+  "metrics": {
+    "duration": {
+      "median_A": 38.25,
+      "median_B": 36.46,
+      "U": 40287.5,
+      "p": 0.26411375465368836,
+      "rank_biserial": 0.05492275464781349,
+      "significant": false
+    },
+    "n_commands": {
+      "median_A": 7.0,
+      "median_B": 6.0,
+      "U": 39752.0,
+      "p": 0.4020266041411782,
+      "rank_biserial": 0.04090075936108928,
+      "significant": false
+    },
+    "aborted_after_check": {
+      "share_A": 0.14736842105263157,
+      "share_B": 0.13059701492537312,
+      "p_fisher": 0.6236383377970789,
+      "significant": false
+    }
+  },
+  "note": "Егер деректер SYNTHETIC болса, бұл нәтиже симуляция; нақты эксперимент ретінде көрсетуге болмайды."
+}

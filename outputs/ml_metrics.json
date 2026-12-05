@@ -1,0 +1,19 @@
+{
+  "n_sessions": 553,
+  "kmeans": {
+    "k": 8,
+    "n_clusters": 8,
+    "noise": 0.0,
+    "silhouette": 0.4412259943917188,
+    "davies_bouldin": 1.1381107411258933,
+    "ARI_vs_synthetic_truth": 0.5524751242534005
+  },
+  "hdbscan": {
+    "n_clusters": 9,
+    "noise": 0.22423146473779385,
+    "silhouette": 0.4646789815530846,
+    "davies_bouldin": 0.8458348775800457,
+    "ARI_vs_synthetic_truth": 0.601404493616995
+  },
+  "projection": "UMAP"
+}

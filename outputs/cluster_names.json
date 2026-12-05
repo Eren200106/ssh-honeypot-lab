@@ -1,0 +1,10 @@
+{
+  "0": "netstat, netstat -an, -an",
+  "1": "/proc/version, cat /proc/version, whoami",
+  "2": "/bin/busybox, /bin/busybox ecchi, ecchi",
+  "3": "xmrig rm, xmrig, x6f x6b",
+  "4": "-la, ls, ls -la",
+  "5": "ecchi, /bin/busybox ecchi, /bin/busybox",
+  "6": ".ssh, grep name, /proc/cpuinfo grep",
+  "7": "cat, uname, uname -a"
+}
